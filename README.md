@@ -1,4 +1,4 @@
-# pixelart
+# NLP_Playground
 
 This is `albert`, a foreign function interface for bash.
 
