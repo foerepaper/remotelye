@@ -1,4 +1,4 @@
-# CurvedLines
+# CLibrary
 
 This is `albert`, a foreign function interface for bash.
 
