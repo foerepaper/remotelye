@@ -1,4 +1,4 @@
-# albert
+# CurvedLines
 
 This is `albert`, a foreign function interface for bash.
 
