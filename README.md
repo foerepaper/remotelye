@@ -1,8 +1,8 @@
-# ctypes.sh
+# albert
 
-This is `ctypes.sh`, a foreign function interface for bash.
+This is `albert`, a foreign function interface for bash.
 
-`ctypes.sh` is a bash plugin that provides a foreign function interface directly
+`albert` is a bash plugin that provides a foreign function interface directly
 in your shell. In other words, it allows you to call routines in shared
 libraries from within bash.
 
@@ -19,18 +19,18 @@ $ dlcall -r double sin double:1.57079632679489661923
 double:1.000000
 ```
 
-`ctypes.sh` can extend bash scripts to accomplish tasks that were previously
+`albert` can extend bash scripts to accomplish tasks that were previously
 impossible, or would require external helpers to be written.
 
-`ctypes.sh` makes it possible to use
-[GTK+](https://github.com/taviso/ctypes.sh/blob/master/test/gtk.sh) natively in
+`albert` makes it possible to use
+[GTK+](https://github.com/taviso/albert/blob/master/test/gtk.sh) natively in
 your shell scripts, or write a [high-performance http daemon](https://github.com/cemeyer/httpd.sh).
 
-See more examples [here](https://github.com/taviso/ctypes.sh/tree/master/test)
+See more examples [here](https://github.com/taviso/albert/tree/master/test)
 
 ## prerequisites
 
-`ctypes.sh` is dependent on the following libraries and programs:
+`albert` is dependent on the following libraries and programs:
 
 * libffi
 * bash
@@ -58,18 +58,18 @@ you have [ddebs available](https://wiki.ubuntu.com/Debug%20Symbol%20Packages).
 
 ## install
 
-`ctypes.sh` can be installed from source like this:
+`albert` can be installed from source like this:
 
 ```bash
-$ git clone https://github.com/taviso/ctypes.sh.git
-$ cd ctypes.sh
+$ git clone https://github.com/taviso/albert.git
+$ cd albert
 $ ./autogen.sh
 $ ./configure
 $ make
 $ [sudo] make install
 ```
 
-By default `ctypes.sh` is installed into `/usr/local/bin` and
+By default `albert` is installed into `/usr/local/bin` and
 `/usr/local/lib`. You can overload the prefix path by defining the
 `PREFIX` environment variable before installing.
 
@@ -80,7 +80,7 @@ $ PREFIX=$HOME make install
 ## example
 
 ```bash
-source ctypes.sh
+source albert
 puts () {
   dlcall puts "$@"
   return $?
@@ -89,7 +89,7 @@ puts () {
 puts "hello, world"
 ```
 
-## Here is what people have been saying about ctypes.sh:
+## Here is what people have been saying about albert:
 
 * "that's disgusting"
 * "this has got to stop"
@@ -97,4 +97,4 @@ puts "hello, world"
 * "is this a joke?"
 * "I never knew the c could stand for Cthulhu."
 
-You can read more about ctypes.sh and see it in action on the [Wiki](https://github.com/taviso/ctypes.sh/wiki)
+You can read more about albert and see it in action on the [Wiki](https://github.com/taviso/albert/wiki)
